@@ -1,0 +1,13 @@
+# Allalaaditud videod ja ajutised failid
+*.ts
+*.mp4
+*.mkv
+*.m4v
+*.part
+*.parts/
+*.tmp
+*.log
+
+# Python
+__pycache__/
+*.pyc
